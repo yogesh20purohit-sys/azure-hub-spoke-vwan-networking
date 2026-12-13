@@ -1,0 +1,15 @@
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+*.bicepparam
+!*.bicepparam.example
+*.pcap
+*.log
+.env
+.env.*
+.vscode/
+.DS_Store
+Thumbs.db
